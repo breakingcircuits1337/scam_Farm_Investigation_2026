@@ -1,0 +1,142 @@
+# Wallet Forensics Findings — Broader Cluster Review
+
+**Prepared:** 2026-10-27 (UTC)  
+**Scope:** Read-only desk review of the wallet evidence already present in this case directory, including the October 12 crawl artifacts, corrected October 20 case report, and October 27 tripwire records.  
+**Purpose:** Summarize the wallet graph, evaluate fund-flow claims against available raw records, and identify what is established, inferred, or not established.  
+**Evidence handling:** Existing files were not edited. This is a new report, not a fresh on-chain investigation or legal opinion.
+
+## Executive findings
+
+1. **A real and operational wallet cluster is documented.** The case records show a high-throughput USDC disbursement address (`0x466ba3…3064`), a collection/laundering hub (`0x687537…80ae`), dozens of pass-through recipients, and multiple downstream wallets receiving transfers from overlapping recipient sets. The October 20 corrected report describes the operational pattern as fresh wallet seeding, sponsored gas, collection, payout scattering, and subsequent consolidation. These behavioral links are supported to varying degrees by the saved transaction data; they do not identify the humans controlling the addresses.
+2. **The early crawl found a graph, not $750,000 of proven victim losses.** `recipients_cluster.json` records 61 seeds, 252 nodes, and 2,863 edges, with 13 recipient destinations reached by at least two seeds. Its “top receivers” are cumulative observed receipts in that crawl, not a loss total and not proof every incoming dollar was scam-derived. The later `FINAL-REPORT.md` expressly corrects prior loss framing: directly observed victim-pattern intake through the collection hub for Oct 10–20 was 21,715.39 USDC from 18 wallets, within 36,995.31 USDC total hub intake and 683.25 PYUSD intake during that period.
+3. **The reported $10,000,000 USDC transfer to the address described as Kraken is real, but its attribution to scam proceeds was false.** The saved second-hop raw record identifies the sender as `0xee7ae85f…b4055`, an institutional liquidity/OTC entity, not the alleged master consolidator. The corrected October 20 `FINAL-REPORT.md` and the amended Kraken submission retract the claim that this $10M was cluster proceeds. They instead describe a smaller, indirect cluster-to-OTC connection and propose records preservation as an investigative lead—not a freeze allegation against Kraken or the OTC desk.
+4. **The October 27 watched-wallet snapshot indicates concentrated balances, not an aggregate cluster-wide balance.** At 08:53:46Z, the tripwire report lists a watched-four surface of 459,696.67 USD-equivalent: 9968 at 110,323.677690 USDC and 109,177.316759 USDT; 5e11 at 163,799.937550 USDC and 72,490.000200 USDT; b40e at 3,905.735185 USDC; hub at zero USDC/USDT. This is a time-stamped, selected-wallet subtotal; it must not be represented as all assets in the broader graph or as confirmed recoverable proceeds. Several monitoring counters were known to drift or fail, so balance and transaction rows—not counter increments—are the stronger evidence.
+5. **Counterfeit-token poisoning is a demonstrated confounder.** The October 27 alerts describe forged transfer events using fake-token contracts and homoglyph symbols. These events can make an address appear to have sent tokens it did not send. Token symbols and displayed amounts alone are not evidence of real value: contract address, transfer log, token decimals, transaction success, and balance reconciliation matter. Genuine USDC/USDT contracts and actual wallet balance changes must be analyzed separately from fake-token Transfer logs.
+6. **The old second-hop totals are not reliable as a money-laundering or victim-loss measure.** The second-hop pull contains overlapping per-wallet histories and has page-capped pulls (six of thirteen seeds returned 1,000 rows). The derived 4,491 edges and downstream totals therefore reflect a bounded, overlapping sample, not 4,491 unique transfers or complete history. Repeated hashes, institutional liquidity flows, mixed assets, and non-cluster origins must be resolved before attributing aggregate value.
+7. **No person, exchange account, or final cash-out account is identified by this review.** The records support transaction-level links and investigative leads. They do not establish beneficial ownership, criminal intent for every linked wallet, or a direct cluster-to-Kraken transfer.
+
+## 1. Sources examined and evidence quality
+
+### Primary local evidence reviewed
+
+- `evidence/wallets/0xc0bd7bdfccdda29f9060f78dc61a53c05fc8e4a1/tokentxs-asc.json` and `balance.json` — one genuine USDC transfer in the captured response and a zero ETH balance response.
+- `evidence/wallets/0x466ba3edd0783b0e0e675b50e7e59396b0433064/tokentxs-desc.json` — 100 recent genuine USDC rows covering roughly five minutes at the captured point; not a complete history.
+- `evidence/wallets/recipients.txt`, `recipients_checked.json`, `recipients_cluster.json` — 61 selected recipient addresses, code-based contract/EOA classification, and the summarized one-hop crawl.
+- `evidence/wallets/second-hop-raw.json`, `second-hop-analysis.json`, `crawl_recipients.py`, and `crawl_second_hop.py` — raw per-seed token histories and derived second-hop graph.
+- `FINAL-REPORT.md` (dated Oct 20) and `all-reports/kraken-amended-submission.md` — corrected case assessment and correction to the prior Kraken attribution.
+- `2026-10-21/cluster-watch/TRIPWIRE-ALERT-2026-10-27-0802Z.md`, `TRIPWIRE-ALERT-2026-10-27-0930Z.md`, and associated `raw/tw0822_*` files — later spot-checks of selected watched wallets and poisoning activity.
+
+### Provenance caveat
+
+This was a local-artifact review. I did **not** query a live blockchain explorer or node, and did not independently re-fetch or cryptographically verify every transaction. The project includes dated SHA-256 manifests, but this review did not recompute each artifact hash against the manifests. Statements below are therefore phrased as findings from the saved records unless a specific raw record was directly inspected here. Snapshot dates matter: October 12 graph data, October 20 corrected analysis, and October 27 balance checks are distinct observation periods.
+
+## 2. Wallet roles and evidence-backed relationships
+
+### A. Victim/payment-flow seed: `0xc0bd7bdfccdda29f9060f78dc61a53c05fc8e4a1`
+
+The saved Etherscan-format token response contains one transfer of **35.00 USDC** (6 decimals) from `0x466ba3edd0783b0e0e675b50e7e59396b0433064` to this address. The recorded transaction is `0x9cdbcb75752f08832da78e783aee3646983824200b871e88f1c19ff1a6a8e614`, block 26,178,201, timestamp 2026-10-12 18:31:11Z. The local `balance.json` reports zero ETH at its capture time.
+
+What this establishes: the captured file records a genuine USDC transfer from the distribution wallet to this address. It does **not** by itself establish that this address was a victim-controlled wallet, that the transfer was a reward, or what happened after the snapshot. The October 12 `WALLET-ANALYSIS.md` calls it a “task reward” address, but this is interpretation, not a transaction field. The October 20 report says the address was later re-funded and used in a victim-pattern example; those later claims should be sourced to that report’s refresh artifacts if used in a filing.
+
+### B. High-throughput distribution wallet: `0x466ba3edd0783b0e0e675b50e7e59396b0433064`
+
+The saved recent-history file contains 100 **genuine USDC** records, all with the canonical USDC contract `0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48`; it spans approximately 1791832967–1791835955 Unix seconds (about 4m 58s). In that bounded sample, 77 records are outgoing, totaling 16,894.26 USDC, and 23 are incoming, totaling 11,614.887942 USDC. The same file visibly includes frequent small and medium outgoing transfers and repeat recipients. It is a sample of recent activity, not a full-window total or a reliable basis for lifetime transaction counts.
+
+The Oct 20 `FINAL-REPORT.md` separately reports 200,086 normal transactions, 223,787 token transfers, and 102,849.17 USDC received from 296 unique senders during the sampled Oct 15–20 window. It characterizes the wallet as a disbursement/treasury wallet that seeds and re-seeds fresh wallets. Those aggregate figures are attributed to the report’s deeper refresh artifacts, not recalculated from the 100-row local history inspected here. The older claim that it was a likely exchange hot wallet is explicitly superseded by later case analysis; no exchange attribution should be inferred from volume alone.
+
+### C. Collection hub: `0x687537376e0e26cd0e4701e69424f5684ff480ae`
+
+The October 20 corrected report describes this as a collection/scatter hub and gives all-time/window totals for Oct 10–20: 36,995.31 USDC in across 42 transfers from 37 senders; 36,041.19 USDC out across 183 transfers to 86 recipients; and 683.25 PYUSD in. It also describes gas sponsorship, zero-value USDC canaries, and counterfeit-token poisoning. Those claims are materially more specific than the subset of hub rows available in the selected October 27 raw files reviewed here, and should be cited with the referenced refresh artifacts in `FINAL-REPORT.md` if used externally.
+
+The October 27 tripwire snapshots say the live hub had zero USDC and USDT, with a small ETH dust balance, and that its normal transaction/token-transfer history appeared unchanged despite Blockscout counter drift and a long fetch outage. This is a snapshot and the monitor was degraded; it does not prove no future activity or say anything about every linked wallet.
+
+### D. One-hop recipient graph and consolidation candidates
+
+`recipients_cluster.json` reports **61 seeds, 252 nodes, 2,863 edges, and 13 destinations reached from two or more seed addresses**. The highest recorded aggregate receiver in that crawl is `0xb40e5339861ad496ed6b65d5c259f1177e94d13f` at 174,352.246535 USDC, followed by `0x5e1108f3acd6a16db10f3a2a43cc226ef306e17d` at 97,050.00 USDC, `0x40fcbda9…4e91` at 85,936.969915, and `0x4db263e1…5cb8` at 78,731.404483.
+
+The “consolidation point” source counts in the JSON are directly checkable against that derived graph. Examples include `0x93cbfd95…ae75` (six source seeds), `0x7e787230…1272` (five), and `0x9968f868…416f`, `0xee7ae85f…b4055`, and `0xee7a495f…4055` (three each). This is evidence that multiple sampled seed addresses sent tokens to those same destinations. It is not proof that all senders shared an owner. It also does not prove that the full value received by a destination originated from the suspected operation; cross-contamination, unrelated counterparties, and existing balances are possible.
+
+The old `CLUSTER-ANALYSIS.md` reports the top ten receivers as approximately $713K and calls the overall network “$750K+.” The JSON’s top-10 values sum to about **$713,905.48**; its top-20 values sum to about **$880,388.15**. These are graph output sums, not measured victim losses, not unique-source totals, and not an amount confirmed to have been stolen. The later `FINAL-REPORT.md` appropriately withdraws the older $18.5M+ “victim losses” framing and narrows directly observed victim-pattern intake.
+
+## 3. Second-hop crawl: what it says and what it cannot say
+
+### Recorded outputs
+
+The second-hop summary lists 13 seeds and 4,491 edges, and ranks `0x17dc4d78e8abca9408c43541beb3c8215655403a` at 10,000,000 USDC. The second-hop script requests up to ten pages of 100 rows per seed. In the saved raw JSON, six seeds have exactly 1,000 rows, the configured maximum, so their histories are truncated at the page cap. The observed pull spans approximately Aug 16–Oct 12, 2026.
+
+The saved raw file has **7,126 rows from 13 seeds**. It contains overlapping histories: the same transaction can occur in the pulls for different queried wallets, and a single transaction can produce multiple token-transfer records. There are 6,166 distinct transaction hashes across those 7,126 token rows. In the derived analysis, 4,491 edges are all rows whose displayed token symbol passed the script’s “USDC” condition; 754 are marked as seed-outgoing and 3,737 as incoming. Summing the outgoing edge amounts yields 22,885,070.658997 USDC-equivalent as represented by those rows, but this is a gross, overlapping, bounded-history sum—not a clean total of unique movement. Deduplicating only outgoing records by transaction hash reduces that gross to 10,685,131.078207, still not a scam-attributable amount and not a complete, reconciled flow measure.
+
+The crawler classifies rows by `tokenSymbol`, not canonical token contract address. The raw history includes homoglyph/fake-token symbols alongside genuine USDC, USDT, and PYUSD. Therefore symbol-only aggregation can mix genuine tokens with counterfeit token event rows. Any re-analysis must filter on chain ID and canonical contract address first, then successful transaction and correct direction, and deduplicate transfer logs/transaction identities with a clearly stated method.
+
+### The “Kraken $10M” claim — correction
+
+The raw second-hop entry for the 10,000,000 USDC transfer identifies:
+
+- **Sender:** `0xee7ae85f2fe2239e27d9c1e23fffe168d63b4055`
+- **Recipient:** `0x17dc4d78e8abca9408c43541beb3c8215655403a`
+- **Contract:** canonical USDC, `0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48`
+- **Transaction:** `0x6de0adc83e6bfb28facff5b6d7bef45edee7027e6a4865da15965103cc5eb828`
+
+This record does **not** show `0xb40e…d13f` (the alleged master consolidator) as sender. The corrected October 20 `FINAL-REPORT.md` identifies `0xee7ae85f…b4055` as an institutional OTC/liquidity entity and explicitly states that the $10M attribution to scam proceeds was false and retracted. It also says the OTC desk settled its own flows at Kraken and should not be treated as accused of wrongdoing. Its proposed investigative lead is to seek the desk’s client/trade records for much smaller cluster-attributable transfers observed into the desk—not to claim the $10M was stolen cluster money. The October 12 `SECOND-HOP-ANALYSIS.md` and any draft based on its $10M/$18.5M framing are superseded and should not be re-sent as fact.
+
+## 4. October 27 watched-wallet balance picture
+
+The 09:30Z tripwire alert reports a live pull at 08:53:46Z. It gives:
+
+| Watched address / label | USDC | USDT | Interpretation in that alert |
+|---|---:|---:|---|
+| b40e (`0xb40e…d13f`) | 3,905.735185 | 0 | Reported unchanged/parked in this pass |
+| 5e11 (`0x5e1108…e17d`) | 163,799.937550 | 72,490.000200 | Reported unchanged/parked in this pass |
+| 9968 (`0x9968…416f`) | 110,323.677690 | 109,177.316759 | Incoming-only microdeposit stream in the covered window |
+| Hub (`0x6875…80ae`) | 0 | 0 | Dark monitoring lane; live-checked as unchanged |
+| **Watched-four subtotal** | **278,029.350425** | **181,667.316959** | **459,696.667384 combined** |
+
+For 9968, the alert says its Oct 27 07:15:05–08:53:59Z outage reconciliation found 49 genuine USDC inbound rows totaling 42.664240 and 84 genuine USDT inbound rows totaling 84.848360, with no genuine outbound and no row of five units or more. Two additional poison rows were excluded. The associated balance increase was reported as within the established stream envelope, with lag between the monitor baseline and transfer-row sums. This account is a live intake/holding point in the sampled window, but the reviewed evidence does not establish the identities or motives of its many fresh senders.
+
+The alert’s total is a selected four-wallet subtotal. It excludes other linked wallets, contract pots, any other assets, and any liabilities or prior movements. It is not an audited valuation, a sum of all scam proceeds, or proof that all balances are legally freezeable. The case itself says no filings were made and action required approval.
+
+## 5. Poisoning and fake-token activity
+
+The October 27 alerts document fake-token transfers that display the watched wallet (especially 9968) as sender while directing fake units to known phantom/twin recipients. In the 07:08–07:14Z 9968 wave, the 0802Z alert describes four 450-unit fake-token mirrors. It identifies two new counterfeit-token contracts and two new signer/helper infrastructure addresses, alongside already-known signers. The 0930Z alert describes two further fake-token rows and reports no genuine USDC/USDT outbound during the covered balance window.
+
+These are not real USDC/USDT transfers merely because the symbol resembles a stablecoin. The fake contracts do not change canonical USDC/USDT balances. Conversely, counterfeit events may still be useful evidence of an address-poisoning campaign or deliberate history manipulation. Proper validation requires checking the emitting contract, event logs, transaction status, recovered signer, destination address, and balance delta. The user-interface symbol is not a reliable identifier.
+
+## 6. Confidence assessment
+
+### High confidence from examined local records
+
+- The saved 35 USDC transaction exists in the seed wallet’s token-transfer response, from the 0x466B distribution address.
+- The sampled recent 0x466B response contains frequent genuine USDC transfers and a dense outbound pattern.
+- The October 12 graph artifact records common recipient destinations and a set of multi-source destinations.
+- The saved second-hop raw row for the $10M transfer names 0xee7ae85f…b4055 as sender, not 0xb40e…d13f.
+- The corrected October 20 report retracts the prior assertion that this $10M was scam proceeds from the master consolidator and retracts the $18.5M victim-loss framing.
+- The Oct 27 alert’s watched-four balances and poison-vs-genuine adjudications are internally consistent with its stated timestamp and observed raw balance responses reviewed here.
+
+### Moderate confidence / reasonable cluster interpretation
+
+- Multiple fresh or small-purpose recipients converging on common addresses, combined with the reported seed/disbursement/collection pattern, is consistent with a coordinated wallet operation.
+- The described gas sponsorship, repeated micro-payouts, scatter to many recipients, and collection into multi-source nodes support a working hypothesis of organized wallet infrastructure.
+- The poisoning activity likely intends to mislead wallet users by planting misleading token-transfer history; control and intended victim interaction are inferential rather than directly visible from an ERC-20 log alone.
+
+### Not established by this review
+
+- Beneficial ownership or identity of any wallet operator, recipient, signer, or exchange customer.
+- That every recipient or source in the graph is controlled by the same actor or knowingly participated in fraud.
+- A full lifetime gross/net flow, unique-value trail, loss amount, or amount recoverable.
+- Direct transfer of $10M in scam proceeds from the core cluster to Kraken.
+- That any unlabeled high-volume wallet is an exchange, OTC desk, mixer, or cash-out point absent independent attribution.
+- Current balances after the Oct 27 snapshot or the status of any filing, freeze, seizure, or exchange review.
+
+## 7. Recommended follow-up analysis (read-only)
+
+1. **Rebuild the graph from raw transfer records with deterministic filters.** Use chain ID, canonical contract address, successful status, transfer log identity, direction, timestamp, and block number. Keep genuine USDC/USDT/PYUSD apart from fake contracts; deduplicate repeated transaction/log records; expose page caps and query coverage per address.
+2. **Reconcile every key balance at a common block.** For each selected wallet, compare canonical `balanceOf` at a block to complete inbound-minus-outbound rows over a stated baseline. Avoid mixing snapshot times or Blockscout counter totals with Etherscan transfer evidence.
+3. **Re-evaluate the OTC nexus separately from the scam cluster.** Keep the institutional counterparty’s full activity out of scam proceeds unless a specific incoming transfer can be traced from a cluster-controlled source and amount/time are reconciled. Use the corrected Kraken submission’s bounded Oct 8–12 / Oct 19–21 claim and source evidence, not the obsolete 10M claim.
+4. **Treat exchange attribution as a lead, not a finding.** Any subpoena or KYC inference requires confirmation from the exchange, law enforcement, or reputable independent attribution. Do not call an address a “Kraken deposit” based only on unrelated treasury flows or a label mentioned in a superseded report.
+5. **Preserve monitoring continuity.** The Oct 27 09:30Z alert says the case directory move broke scheduled jobs and left the watched surface without automated monitoring; it explicitly records no scripts/jobs were changed pending approval. Manual live checks or an approved monitor restoration are needed if monitoring is still intended. No change was made as part of this report.
+
+## 8. Conclusion
+
+The evidence supports a substantial, multi-wallet USDC operation with broad recipient scattering, recurring convergence, stablecoin holdings, and a counterfeit-token poisoning overlay. The core patterns warrant continued transaction-level investigation. At the same time, the historical summaries overstate what the early crawl can prove: graph throughput is not victim loss, a destination’s gross receipts are not automatically illicit, and the old $10M Kraken claim was explicitly retracted after source attribution showed the sender was an institutional OTC/liquidity entity. The defensible conclusion is a documented cluster and a set of traceable leads—not a verified $18.5M loss, a confirmed $10M Kraken cash-out, or identified human perpetrators.
+
+**No existing evidence files, reports, scripts, manifests, or data were changed in preparing this report.**

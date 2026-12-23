@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Cluster tripwire monitor: core AvantLink pig-butchering cluster wallets.
+(BreakingCircuits case, ~/Desktop/scammer-site-analysis)
+
+Runs every 15m via Hermes cron `monitor` (no LLM unless output changes).
+Watches, on ETH mainnet:
+  - collection hub      0x687537376e0e26cd0e4701e69424f5684ff480ae
+  - master consolidator 0xb40e5339861ad496ed6b65d5c259f1177e94d13f
+  - holding wallet      0x5e1108f3acd6a16db10f3a2a43cc226ef306e17d (~163K USDC + ~56K USDT)
+  - holding wallet      0x9968f86863cd0b7ce2f965fba2ed2749aa36416f (~106K USDC + ~101K USDT)
+State per wallet: Blockscout counters + USDC balanceOf via 1rpc.io eth_call; USDT
+balanceOf for the two holding wallets. Any change (new tx, token transfer, or
+balance move) wakes the agent.
+
+2026-10-23: token balances now FALL BACK to Blockscout v2 token-balances when
+the 1rpc.io keyless lane is capped/unavailable (per-IP plan limits — the
+2026-10-23 outage left this tripwire balance-blind for hours). Stdout format is
+UNCHANGED so the monitor baseline never shifts on a lane change; the lane used
+is logged only. If BOTH lanes fail the wallet prints its cached line + [cached]
+exactly as before.
+
+Fetch-failure hygiene (per the 2026-10-21 15:39Z analyst pass): a wallet whose
+fetch fails prints its cached line with a " [cached]" suffix — stale data
+self-identifies, and the recovery tick (suffix dropped) wakes the agent so an
+outage can never mask a real event (the 15:39Z tick masked a real +147 USDC
+inbound that way). The state cache itself stays clean: markers are display-only
+and never written to cache, so they cannot stack across consecutive failures.
+
+Failures are logged locally with timestamps, never to stdout — stdout must stay
+deterministic or every tick would look changed."""
+import json
+import os
+import time
+import urllib.request
+
+WALLETS = {
+    "hub": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+    "consolidator": "0xb40e5339861ad496ed6b65d5c259f1177e94d13f",
+    "holding-5e11": "0x5e1108f3acd6a16db10f3a2a43cc226ef306e17d",
+    "holding-9968": "0x9968f86863cd0b7ce2f965fba2ed2749aa36416f",
+}
+USDC = "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+USDT = "0xdac17f958d2ee523a2206206994597c13d831ec7"
+USDT_WALLETS = {"holding-5e11", "holding-9968"}
+WORK = "/home/kbun/Desktop/scammer-site-analysis/2026-10-21/cluster-watch"
+STATE_CACHE = os.path.join(WORK, "cluster_tripwire_state.txt")
+LOG = os.path.join(WORK, "cluster_tripwire.log")
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
+
+
+def log(msg: str) -> None:
+    try:
+        with open(LOG, "a") as f:
+            f.write(time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()) + " " + msg + "\n")
+    except OSError:
+        pass
+
+
+def counters(addr: str) -> str:
+    url = f"https://eth.blockscout.com/api/v2/addresses/{addr}/counters"
+    req = urllib.request.Request(url, headers={**UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        c = json.loads(r.read())
+    return f"txs={c.get('transactions_count','0')} tt={c.get('token_transfers_count','0')}"
+
+
+def token_balance(addr: str, token: str) -> str:
+    data = "0x70a08231" + "0" * 24 + addr[2:].lower()
+    payload = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "eth_call",
+                          "params": [{"to": token, "data": data}, "latest"]}).encode()
+    req = urllib.request.Request("https://1rpc.io/eth", data=payload,
+                                 headers={**UA, "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        d = json.loads(r.read().decode())
+    res = d.get("result")
+    if not res or res == "0x":
+        raise ValueError("bad eth_call result")
+    return f"{int(res, 16) / 1e6:.6f}"
+
+
+BS = "https://eth.blockscout.com/api/v2"
+
+def bs_token_balances(addr: str) -> dict:
+    """One Blockscout GET -> {contract_lower: raw_int} for the tracked tokens.
+    Fallback lane when the 1rpc.io keyless lane is capped/unavailable; verified
+    live 2026-10-23 (items carry token.address_hash, type ERC-20, raw decimal
+    value strings). Returns {} on failure so callers can treat both lanes as
+    failed."""
+    req = urllib.request.Request(
+        f"{BS}/addresses/{addr}/token-balances",
+        headers={**UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        items = json.loads(r.read())
+    out = {}
+    for it in items:
+        t = it.get("token") or {}
+        c = (t.get("address_hash") or "").lower()
+        if c in (USDC, USDT) and (t.get("type") or "").upper().startswith("ERC-20"):
+            try:
+                out[c] = int(str(it.get("value") or "0"))
+            except ValueError:
+                pass
+    return out
+
+
+def fetch_line(name: str, addr: str) -> tuple:
+    c = counters(addr)
+    try:
+        usdc_s = token_balance(addr, USDC)
+        usdt_s = token_balance(addr, USDT) if name in USDT_WALLETS else None
+        lane = "rpc"
+    except Exception:
+        bs = bs_token_balances(addr)
+        if not bs:
+            raise  # both lanes failed -> caller prints the cached line
+        usdc_s = f"{bs.get(USDC, 0) / 1e6:.6f}"
+        usdt_s = f"{bs.get(USDT, 0) / 1e6:.6f}" if name in USDT_WALLETS else None
+        lane = "bs"
+    parts = [name, c, f"usdc={usdc_s}"]
+    if usdt_s is not None:
+        parts.append(f"usdt={usdt_s}")
+    return " ".join(parts), lane
+
+
+def main() -> None:
+    os.makedirs(WORK, exist_ok=True)
+    cached = {}
+    try:
+        for line in open(STATE_CACHE):
+            line = line.strip()
+            if line:
+                cached[line.split(" ", 1)[0]] = line
+    except OSError:
+        pass
+
+    out = []
+    cache_out = []
+    for name, addr in WALLETS.items():
+        try:
+            line, lane = fetch_line(name, addr)
+            log(f"OK lane={lane} " + line)
+            out.append(line)
+            cache_out.append(line)
+        except Exception as e:
+            log(f"FETCH_FAILED {name} {type(e).__name__}: {str(e)[:60]}")
+            clean = cached.get(name, f"{name} NO_STATE_FETCH_FAILED")
+            out.append(clean + " [cached]")  # stale marker: recovery ticks self-identify
+            cache_out.append(clean)           # cache stays clean; markers never stack
+
+    with open(STATE_CACHE, "w") as f:
+        f.write("\n".join(cache_out) + "\n")
+    print("\n".join(out))
+
+
+if __name__ == "__main__":
+    main()

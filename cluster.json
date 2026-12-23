@@ -1,0 +1,1372 @@
+{
+ "case": "USDC address-poisoning + laundering hub",
+ "hub": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+ "generated_at": "2026-10-13T08:41:09Z",
+ "nodes": {
+  "0x687537376e0e26cd0e4701e69424f5684ff480ae": {
+   "role": "collection/laundering hub",
+   "first_seen": "2026-10-10T20:56:00Z"
+  },
+  "0xba2c79022083ee63259c87d4bfda232efaf30c42": {
+   "role": "unknown"
+  },
+  "0x87a455793c9c441be94c56b7cb199de7ef45da5e": {
+   "role": "genesis gas funder of the hub (sent 0.1075 ETH at hub birth, 2026-10-10)"
+  },
+  "0xd09fc2bae91bd4d41ebdbd26274a2d1987040550": {
+   "role": "unknown"
+  },
+  "0xd09f72e6e2dfac4718bb02e2fb4b96c8ab8c0550": {
+   "role": "unknown"
+  },
+  "0xd09fc2b370656ce13e4bc01e18817a39b76f0550": {
+   "role": "unknown"
+  },
+  "0xd09fc3d439377076c357829f7316d9a773940550": {
+   "role": "unknown"
+  },
+  "0xba2c6099e69e293f8a14c57a1680778c02930c42": {
+   "role": "fake-token sender to hub"
+  },
+  "0xcb83e4d3a167bb32f13ac14d2722160f47f842fa": {
+   "role": "unknown"
+  },
+  "0xf61f5b035413070599fa7beb1a2861acb8e71bfa": {
+   "role": "unknown"
+  },
+  "0xf61f70c95f1e1a2ddbcde890c5a546df25a91bfa": {
+   "role": "unknown"
+  },
+  "0x919db2114adcfc5957e800820d4a4a98a38c0648": {
+   "role": "unknown"
+  },
+  "0xf61fe3c82341632b6a06228dbe1be5ed50841bfa": {
+   "role": "unknown"
+  },
+  "0x9cc29b67bfa7ba822ac9f4abe65071651377710c": {
+   "role": "unknown"
+  },
+  "0x9cc23b00a4c2cc142d2df62bb697ab60b718710c": {
+   "role": "unknown"
+  },
+  "0x2dae6a4c64e4777246a0a9d10232d9093f9f2469": {
+   "role": "unknown"
+  },
+  "0x9cc27bf146848783a1c7fb0d5f76edc73dc4710c": {
+   "role": "unknown"
+  },
+  "0xbbdd53028124561b54af4d9a2e299be63e441257": {
+   "role": "unknown"
+  },
+  "0x01e8c869862cfbed1fcc13844045d55a928deaeb": {
+   "role": "unknown"
+  },
+  "0xea8f47b0f492ee145f40ccb20a936c1afd9cc7f5": {
+   "role": "unknown"
+  },
+  "0xae4ed3179917ec3aaaa81f41da546c724a643e88": {
+   "role": "unknown"
+  },
+  "0x90310cf1b4f5dcdaad78dcb990a7c6ee1241c345": {
+   "role": "unknown"
+  },
+  "0x0698b572e892dbf828835846743de0edcac8c613": {
+   "role": "unknown"
+  },
+  "0x0698230a5013a15aab06a80808e50de0caedc613": {
+   "role": "unknown"
+  },
+  "0x06984fa31e2af49c9da346fb79ae5cf94298c613": {
+   "role": "unknown"
+  },
+  "0xae4e76328209796150d48d284c0a5ec139643e88": {
+   "role": "unknown"
+  },
+  "0x8f75b2649945ec5d4ce8b8a605c2aad023a3d2d2": {
+   "role": "unknown"
+  },
+  "0xcc208264ca59de00f54f16e35d51ecea99dfc32b": {
+   "role": "unknown"
+  },
+  "0xdbed1de7e3b68f99d3d1b1edba3afa59ff950c11": {
+   "role": "unknown"
+  },
+  "0x7cedb5e2ce25d9799cd2a288a6e51479946454dc": {
+   "role": "unknown"
+  },
+  "0x7cedb90e393f82dea4009178f4301284b84754dc": {
+   "role": "unknown"
+  },
+  "0x7cedb0f4ea5ff1051a690bc619b305977e7554dc": {
+   "role": "unknown"
+  },
+  "0x5053f9a31a69c14f41fb3b61785c263a8763c262": {
+   "role": "unknown"
+  },
+  "0xb603d969115991db31cb83f1ce25ee7fadaee26c": {
+   "role": "unknown"
+  },
+  "0x72c5cff330ebdad0d4787318f244855700767fab": {
+   "role": "unknown"
+  },
+  "0xd09f711e98853fc46b0b305597e9e0878e620550": {
+   "role": "unknown"
+  },
+  "0xf61f261e41e62b36e259798048249372af181bfa": {
+   "role": "unknown"
+  },
+  "0x919d1c348529d36c52aebb838c98c8fc2e750648": {
+   "role": "unknown"
+  },
+  "0x919d92c20cddb0f151128ff58dd08c0c68360648": {
+   "role": "unknown"
+  },
+  "0x9cc23406713ed499fba883c74d617a175779710c": {
+   "role": "unknown"
+  },
+  "0x2dae2e977dd75d42ada92e276b8b8f09ec8f2469": {
+   "role": "unknown"
+  },
+  "0x2daeb4011af63689b9fc3c2b48c8a39836132469": {
+   "role": "unknown"
+  },
+  "0x7d6fb28b1c4b97df40d7d33045fb2e8fa9b0d4cc": {
+   "role": "unknown"
+  },
+  "0x7d6f3dc77742bed9a6e0b09db6346780f980d4cc": {
+   "role": "unknown"
+  },
+  "0x9db3f06008d91bb5c0b4749a1ec5983e25814dbc": {
+   "role": "unknown"
+  },
+  "0x7d6f839979b4eb479aa7bfb21378481f0d1bd4cc": {
+   "role": "unknown"
+  },
+  "0x069853b866e7099d41de09963af5d5e05f2ec613": {
+   "role": "unknown"
+  },
+  "0x9db33158b3e530a30ffc896d75e7c28662984dbc": {
+   "role": "unknown"
+  },
+  "0x5d31b47013c0ca63cc3eefd1bf3ff18415b56428": {
+   "role": "unknown"
+  },
+  "0x78c27837d6ee5ecc0532ff91045f1a82cd28f69e": {
+   "role": "unknown"
+  },
+  "0xf7a153b81d34dc07bba25fa52c6d046ae4e5936d": {
+   "role": "unknown"
+  },
+  "0x3c99b629bea45202aab258e15670987b0c14d203": {
+   "role": "unknown"
+  },
+  "0x9bf66d30cd2492389ab8fd51b9929cc6e88ab921": {
+   "role": "unknown"
+  },
+  "0x78c20c36bd1d2f57c1534fe27a68910c3e08f69e": {
+   "role": "unknown"
+  },
+  "0xf7a11f6eccdf096fd5486c8361979eee15d5936d": {
+   "role": "unknown"
+  },
+  "0x8f755b5464e0186bc650482fcecae509166ad2d2": {
+   "role": "unknown"
+  },
+  "0x69a52a0570636ca391175ce619bbb9d348040bbc": {
+   "role": "unknown"
+  },
+  "0x8f7582e4175419ec022ac4baffff38f20361d2d2": {
+   "role": "unknown"
+  },
+  "0xcc20e1793bd729a45a8ea40e754d8e6eb81ec32b": {
+   "role": "unknown"
+  },
+  "0xcc20eb26c62934694fe5fbb284f2d2d5db8bc32b": {
+   "role": "unknown"
+  },
+  "0xfab29da12e674988d6d9ae575f1c0b69e606c1e9": {
+   "role": "unknown"
+  },
+  "0x07537198e316cbb450b71e8aaf663a3c8e1e6b8e": {
+   "role": "unknown"
+  },
+  "0xdbeddb82f1c709cd4de220b949bd4f3e97bd0c11": {
+   "role": "unknown"
+  },
+  "0x1c4478a324697dc8733ba1710c94f26640fa5a3e": {
+   "role": "unknown"
+  },
+  "0x01e8583419b626ec8a870e9aa8f28f9f8184eaeb": {
+   "role": "unknown"
+  },
+  "0xbbdd46225b1d3e8418b65c1c8caf2dd56d201257": {
+   "role": "unknown"
+  },
+  "0x01e8b14a0794ddd69f88000b47f762f1c7ddeaeb": {
+   "role": "unknown"
+  },
+  "0x3bb838e724c62ec9b3e45125358d8038d34a7d70": {
+   "role": "unknown"
+  },
+  "0xdbed21f22a31760b06ceaec780b013e9d6d60c11": {
+   "role": "unknown"
+  },
+  "0xc0bd7bdfccdda29f9060f78dc61a53c05fc8e4a1": {
+   "role": "victim / gas-sponsored forwarder (received 0.0005 ETH from hub right before forwarding 1,545 USDC)"
+  },
+  "0x466ba3edd0783b0e0e675b50e7e59396b0433064": {
+   "role": "funding source / likely exchange hot wallet (181k+ txs, USDC payout wallet)"
+  },
+  "0xe3c1d50f989ccc1f73ba5830eba7d9cc337d3d2a": {
+   "role": "FAKE token contract \u2014 '\u144c\u200dS\u200c\u216e\u200b\u0421' homoglyph USDC (address-poisoning token)"
+  }
+ },
+ "edges_total": 100,
+ "edges": [
+  {
+   "tx": "0xedd0f550240060306caa4a54f197240c75754ba0acef7cac9fb83f277e6cf3b5",
+   "block": "26164565",
+   "ts": "1791665783",
+   "from": "0xba2c79022083ee63259c87d4bfda232efaf30c42",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 1250.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xece4fa522f47fd77421d0d49fa6f814ea9dd3465a8f7562b73e5e4e4fa10bf15",
+   "block": "26164567",
+   "ts": "1791665807",
+   "from": "0x87a455793c9c441be94c56b7cb199de7ef45da5e",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 509.86,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x5564e8ec122ccbd75bf2b363e4882f2c91efe277470660217bec9a148e9cd5fe",
+   "block": "26164571",
+   "ts": "1791665855",
+   "from": "0x87a455793c9c441be94c56b7cb199de7ef45da5e",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 109.440128,
+   "token": "PYUSD",
+   "real": true,
+   "kind": "real-PYUSD"
+  },
+  {
+   "tx": "0x81bbe8333a71737e656147f29b59a2685fb6265c111c4787234f702feba33fa3",
+   "block": "26164585",
+   "ts": "1791666023",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09fc2bae91bd4d41ebdbd26274a2d1987040550",
+   "amount": 314.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xc339b6c3dc3bfc06289f97246c7e8dbf68e144d52314c1bcb4aa300671da5756",
+   "block": "26164591",
+   "ts": "1791666095",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09f72e6e2dfac4718bb02e2fb4b96c8ab8c0550",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xa2ccf8baea9d2d1e3d0ecef9add6ab29df3da9d447332a727c8d8a066a3419cd",
+   "block": "26164603",
+   "ts": "1791666239",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09fc2b370656ce13e4bc01e18817a39b76f0550",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x3d4593668599422733815eaecc873f02f708c8d90ae7b375925e041eba4164c1",
+   "block": "26164632",
+   "ts": "1791666587",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09fc3d439377076c357829f7316d9a773940550",
+   "amount": 314.0,
+   "token": "\u144c\u200dS\u200c\u216e\u200b\u0421",
+   "real": false,
+   "kind": "fake-\u144c\u200dS\u200c\u216e\u200b\u0421"
+  },
+  {
+   "tx": "0x3d4593668599422733815eaecc873f02f708c8d90ae7b375925e041eba4164c1",
+   "block": "26164632",
+   "ts": "1791666587",
+   "from": "0xba2c6099e69e293f8a14c57a1680778c02930c42",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 1250.0,
+   "token": "\u144c\u200dS\u200c\u216e\u200b\u0421",
+   "real": false,
+   "kind": "fake-\u144c\u200dS\u200c\u216e\u200b\u0421"
+  },
+  {
+   "tx": "0x4b1ccd6896dde81c866a75a78ff6888beff2db5f6359f7f481d2af83fb9fada7",
+   "block": "26164647",
+   "ts": "1791666767",
+   "from": "0xcb83e4d3a167bb32f13ac14d2722160f47f842fa",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 5.0,
+   "token": "DYNAMO",
+   "real": false,
+   "kind": "fake-DYNAMO"
+  },
+  {
+   "tx": "0xdf9d972999bebb5bb95b53502b50cdfcb7e1ee62a03f87ee30afe25ec8788176",
+   "block": "26164691",
+   "ts": "1791667295",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xf61f5b035413070599fa7beb1a2861acb8e71bfa",
+   "amount": 550.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x492b847ad5cda7c7ba02b3767cbf64357edf0eb760e428b3fa1b6f16237bc03e",
+   "block": "26164719",
+   "ts": "1791667631",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xf61f70c95f1e1a2ddbcde890c5a546df25a91bfa",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x9c2aeb54d38115494afa2e819c5e35272fc6a1b345eb7fcaba542ea61652699f",
+   "block": "26164721",
+   "ts": "1791667655",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x919db2114adcfc5957e800820d4a4a98a38c0648",
+   "amount": 50.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x76d0693b2d2367b871cc10dbdb9284b492b58bb8d1abc88e15130e5470410e61",
+   "block": "26164723",
+   "ts": "1791667679",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09fc2b370656ce13e4bc01e18817a39b76f0550",
+   "amount": 314.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x22d93695b0a414255cf043b05aeec5c700ffe31a9e1b81117c2d8155fa8d4162",
+   "block": "26164737",
+   "ts": "1791667847",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xf61fe3c82341632b6a06228dbe1be5ed50841bfa",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xc4f69ca172f9a2b747600b506ba84e98c295fdeb00e878c52de2445a6c5ea086",
+   "block": "26164820",
+   "ts": "1791668843",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xf61fe3c82341632b6a06228dbe1be5ed50841bfa",
+   "amount": 550.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x232a2a1a6876282a8f026ef974d85eccfe99dd6cb95c7e73d0fe8dd690b397a5",
+   "block": "26165041",
+   "ts": "1791671495",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x9cc29b67bfa7ba822ac9f4abe65071651377710c",
+   "amount": 235.7,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x2ce01eb7fc1fe8ab6aa6c74882d78eb7857e1483618a26ede73e1d873be1de4a",
+   "block": "26165051",
+   "ts": "1791671615",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x919db2114adcfc5957e800820d4a4a98a38c0648",
+   "amount": 20.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x2d8edf0fe75f29261b2a2143b46c30d14343c9918b258322155c4dc366a253da",
+   "block": "26165054",
+   "ts": "1791671651",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x9cc23b00a4c2cc142d2df62bb697ab60b718710c",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x39e1c22ca0e3fe998c9ddba998a9f389e132f34e2064fe7c00b495786671112f",
+   "block": "26165091",
+   "ts": "1791672095",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x2dae6a4c64e4777246a0a9d10232d9093f9f2469",
+   "amount": 90.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x720c34cd4d818b0901457d1f02c6a0ee104ff07c1f28093233c67f8f856c980a",
+   "block": "26165110",
+   "ts": "1791672323",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x9cc27bf146848783a1c7fb0d5f76edc73dc4710c",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xfa1932fc10844d1842bc6fbde755306ec2463fb7593c8d987698bcec65bdaed6",
+   "block": "26165111",
+   "ts": "1791672335",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x9cc27bf146848783a1c7fb0d5f76edc73dc4710c",
+   "amount": 235.7,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x744915f9a7a212bc575ca2da3eb0322849663f7fe4cdb63136d1ee93d51980a6",
+   "block": "26165178",
+   "ts": "1791673151",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xbbdd53028124561b54af4d9a2e299be63e441257",
+   "amount": 101.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x2e596b1befcf214fd7d3a3160c8f416367275281287cf8628401a31f9d8a0393",
+   "block": "26165293",
+   "ts": "1791674543",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x01e8c869862cfbed1fcc13844045d55a928deaeb",
+   "amount": 76.67,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xf88be37c9096ffd24b6a96b210a69f95f511808d399c2e035f28fc4c290fc2da",
+   "block": "26165400",
+   "ts": "1791675827",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xea8f47b0f492ee145f40ccb20a936c1afd9cc7f5",
+   "amount": 300.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xf0fe9d9a37fe6012d013cc763289392c38174db5dff924ad45f73d73eace7739",
+   "block": "26165661",
+   "ts": "1791678971",
+   "from": "0xae4ed3179917ec3aaaa81f41da546c724a643e88",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 261.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x8dc819d03a18715b3f00f9867cad3ae773efdcdfdb2361d2381ead567f2ad889",
+   "block": "26165668",
+   "ts": "1791679055",
+   "from": "0x90310cf1b4f5dcdaad78dcb990a7c6ee1241c345",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 1105.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x013825237e6ac70fb267eb5bbf14e1baa892ee6ca50aeb6391d0b2fad1a262dd",
+   "block": "26165674",
+   "ts": "1791679127",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x0698b572e892dbf828835846743de0edcac8c613",
+   "amount": 280.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xa8983b8d662255555b637c762ce9721fca3ea1568dab66b27d072f0de11fdec2",
+   "block": "26165696",
+   "ts": "1791679391",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x0698230a5013a15aab06a80808e50de0caedc613",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x15b0b4117fc3d45d9ec2568e196d1b4193008830a984975814b787cfec680306",
+   "block": "26165699",
+   "ts": "1791679427",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xea8f47b0f492ee145f40ccb20a936c1afd9cc7f5",
+   "amount": 50.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x3ccba32506285ca7257f45667c57d5d7a977b4f9310a54baf4e07aad08a8f1e2",
+   "block": "26165706",
+   "ts": "1791679511",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x06984fa31e2af49c9da346fb79ae5cf94298c613",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xd39ab5553bfa1548cd0afb658fccfb3d01ccaa08854d59dc4d283bc576c42a22",
+   "block": "26165709",
+   "ts": "1791679547",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x06984fa31e2af49c9da346fb79ae5cf94298c613",
+   "amount": 280.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x8c7a7b1b7c99cc57e3d61065065539b45fd0654f2cc5048be49d062f7286d9f9",
+   "block": "26165761",
+   "ts": "1791680183",
+   "from": "0xae4e76328209796150d48d284c0a5ec139643e88",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 261.0,
+   "token": "\u144c\u200dS\u200c\u216e\u200b\u0421",
+   "real": false,
+   "kind": "fake-\u144c\u200dS\u200c\u216e\u200b\u0421"
+  },
+  {
+   "tx": "0xd37b52c442e8fb2d4109c4b81bc2c9d26bbc6b64dd38bb0dec6f22b86abc3f5e",
+   "block": "26166122",
+   "ts": "1791684527",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x8f75b2649945ec5d4ce8b8a605c2aad023a3d2d2",
+   "amount": 84.96,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x9ed2765edd4c865f8a42de07e8e13be8b522681bc2e9606f05db4dd583bfa787",
+   "block": "26166181",
+   "ts": "1791685235",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xcc208264ca59de00f54f16e35d51ecea99dfc32b",
+   "amount": 97.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x42f4b33355f77b753e6310ddc225648dae70abf9105a190c22dacc220e65fee9",
+   "block": "26166187",
+   "ts": "1791685307",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x0698b572e892dbf828835846743de0edcac8c613",
+   "amount": 55.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x17f5de86e7a15a22333439131ba194922015385cd01026c040ce8167c8023578",
+   "block": "26169914",
+   "ts": "1791730187",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xdbed1de7e3b68f99d3d1b1edba3afa59ff950c11",
+   "amount": 75.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x19e452732a7bba0dfae6a9e26cd03ea54869a88d7797d3e829ac334114ef8758",
+   "block": "26170535",
+   "ts": "1791737675",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x7cedb5e2ce25d9799cd2a288a6e51479946454dc",
+   "amount": 300.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x77d85309b758fa375b9267b7cbf230bd4fab146185210b087aec0938ad3bfbe9",
+   "block": "26170538",
+   "ts": "1791737711",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x01e8c869862cfbed1fcc13844045d55a928deaeb",
+   "amount": 86.24,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xd08c1d598da42480a54c1214e10839121e0cd247689cc43cac52d0d8379bd5d7",
+   "block": "26170726",
+   "ts": "1791739967",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xbbdd53028124561b54af4d9a2e299be63e441257",
+   "amount": 59.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xfdd58608152b0b290b9cd9690e31634c6da31183afd12a22ea679927bf6496b5",
+   "block": "26170779",
+   "ts": "1791740603",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x2dae6a4c64e4777246a0a9d10232d9093f9f2469",
+   "amount": 80.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x7180375156babacedc1bc6717e6669e6e2dd6a07a3fab456a892698e4b75d817",
+   "block": "26171195",
+   "ts": "1791745595",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x7cedb90e393f82dea4009178f4301284b84754dc",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x7c146ed9135dc5533416f2cda8c230e16d340ed66e85cccb01d924fb23ee258f",
+   "block": "26171211",
+   "ts": "1791745787",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x7cedb0f4ea5ff1051a690bc619b305977e7554dc",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x9a03b8daa76546b3970528a800fc968eb345957ea51e5f161b4607306e5d95c9",
+   "block": "26171279",
+   "ts": "1791746603",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x5053f9a31a69c14f41fb3b61785c263a8763c262",
+   "amount": 84.52,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xe3187949fec38239aa143b004cef95b92d46362e2357b6f8bea9def9355fb7ec",
+   "block": "26171396",
+   "ts": "1791748031",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09fc2bae91bd4d41ebdbd26274a2d1987040550",
+   "amount": 35.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x2752a2626ca34db2dab4b54e5becd5c1b665eecb761166384bed60c5a3717e72",
+   "block": "26171397",
+   "ts": "1791748043",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09fc2bae91bd4d41ebdbd26274a2d1987040550",
+   "amount": 65.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x917f4530097443e78eff039cd7bfcc303980e0b17a5da9c4bbaea46167e362a8",
+   "block": "26171515",
+   "ts": "1791749471",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09fc2bae91bd4d41ebdbd26274a2d1987040550",
+   "amount": 20.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xf37e2419c2ec9e4b61f691e66635ed4f9674dd558cd0d94952d6d0cb1c456dae",
+   "block": "26171541",
+   "ts": "1791749783",
+   "from": "0xb603d969115991db31cb83f1ce25ee7fadaee26c",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 854.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xad928db2c6d7407a8ffdbefbcb7a488e092e4ac44e6db66431e8880d6f322e96",
+   "block": "26171587",
+   "ts": "1791750335",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x7cedb0f4ea5ff1051a690bc619b305977e7554dc",
+   "amount": 300.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xd90b2848dd2b5abaebc351fded6f2130eb97f2e34e52063b5761a0463f2590ff",
+   "block": "26171599",
+   "ts": "1791750479",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x72c5cff330ebdad0d4787318f244855700767fab",
+   "amount": 46.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xb4c4d772c7e2fa50a034fe2b884b55adf65e6601fc16959492e596f3486abb16",
+   "block": "26171762",
+   "ts": "1791752435",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09f711e98853fc46b0b305597e9e0878e620550",
+   "amount": 314.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xe916eb7bae1410721eaa3645d4d7cee726133cf72c9a22059cfa31761fe9667d",
+   "block": "26171779",
+   "ts": "1791752639",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xd09fc2b370656ce13e4bc01e18817a39b76f0550",
+   "amount": 314.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x2321476bd9e5ba09d83edfe0be5471cd9aef5ea5fac07377f31128c4e3a374ad",
+   "block": "26171873",
+   "ts": "1791753767",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xf61f261e41e62b36e259798048249372af181bfa",
+   "amount": 550.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xcb7f3d8edd2955241cf663012d7ff970175da91147518386b206c9102ebb1f60",
+   "block": "26171903",
+   "ts": "1791754127",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x919d1c348529d36c52aebb838c98c8fc2e750648",
+   "amount": 50.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xcc527fe2736b8b9c193ef286a51b72bfcb69e6d735de2479841c35ba0e8c6a3a",
+   "block": "26171927",
+   "ts": "1791754415",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x919d92c20cddb0f151128ff58dd08c0c68360648",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xadaa563b71cf67035cd9ab9663ce2509036df13546beb48b8d84a184a0070438",
+   "block": "26171931",
+   "ts": "1791754463",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x919d92c20cddb0f151128ff58dd08c0c68360648",
+   "amount": 50.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x5e765d6f9c234c06b3842c438caa3c753df940141fe128d7a3ebf39c870454a9",
+   "block": "26171982",
+   "ts": "1791755075",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xf61fe3c82341632b6a06228dbe1be5ed50841bfa",
+   "amount": 550.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x8fb79cc590ba1c6526c4e2983f721fd23b40185256688d7a513dc5cd96466793",
+   "block": "26172223",
+   "ts": "1791757967",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x9cc23406713ed499fba883c74d617a175779710c",
+   "amount": 235.7,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x72298c8aa967cb5ce711d5da07c7ca8c5c209491200b1531eea3d6b9445f8001",
+   "block": "26172232",
+   "ts": "1791758087",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x919d1c348529d36c52aebb838c98c8fc2e750648",
+   "amount": 20.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xaf4abebff5c7863030b85c695b41793a5de26fb38fa9476733290ae00b6f1e24",
+   "block": "26172251",
+   "ts": "1791758315",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x9cc27bf146848783a1c7fb0d5f76edc73dc4710c",
+   "amount": 235.7,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x52966ecbd6fbb5c8bae790e307dc538cb96e059f9b9c91968b3debb926759ec9",
+   "block": "26172272",
+   "ts": "1791758567",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x2dae2e977dd75d42ada92e276b8b8f09ec8f2469",
+   "amount": 90.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x2552442dde8e6b976cc7b6f160ffe8842b2d9f8433e81227685b23754592d1b5",
+   "block": "26172300",
+   "ts": "1791758903",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x2daeb4011af63689b9fc3c2b48c8a39836132469",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x136614d06f6b353886365d84f638aefbcd7c9d932c1c307277e53757ae48a768",
+   "block": "26172304",
+   "ts": "1791758951",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x2daeb4011af63689b9fc3c2b48c8a39836132469",
+   "amount": 90.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x8f6daccacae48104eb3a05660237275a2de2b585670ba9e93258717d137e7630",
+   "block": "26172632",
+   "ts": "1791762899",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x7d6fb28b1c4b97df40d7d33045fb2e8fa9b0d4cc",
+   "amount": 190.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xf20f6976902a6d31bd11a97babdfc1257642fff9295c9331e0287cb17b1b847a",
+   "block": "26172765",
+   "ts": "1791764507",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x7d6f3dc77742bed9a6e0b09db6346780f980d4cc",
+   "amount": 190.0,
+   "token": "\u144c\u200dS\u200c\u216e\u200b\u0421",
+   "real": false,
+   "kind": "fake-\u144c\u200dS\u200c\u216e\u200b\u0421"
+  },
+  {
+   "tx": "0x62a08cd92c98d3c3ff9e0df63af937dd523d7a7cbb7d82ef4386580874f7a9ea",
+   "block": "26172776",
+   "ts": "1791764639",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x9db3f06008d91bb5c0b4749a1ec5983e25814dbc",
+   "amount": 0.07128519264920087,
+   "token": "\u0415\u206f\u03a4\u041d\u206f",
+   "real": false,
+   "kind": "fake-\u0415\u206f\u03a4\u041d\u206f"
+  },
+  {
+   "tx": "0xaf27bb49a8fbd8dfa2ab09de30571a74042e51f1ef2825c87099acdae9e7176f",
+   "block": "26172787",
+   "ts": "1791764771",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x0698b572e892dbf828835846743de0edcac8c613",
+   "amount": 85.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xd74b98dc1e83c7e8c5ed4d963d52e393d80aaa42dbd3b0c84e52e1d938f71f95",
+   "block": "26172832",
+   "ts": "1791765311",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x7d6f839979b4eb479aa7bfb21378481f0d1bd4cc",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x6296cdf88b0a49302d1c7d893a97b85d79ed5da6872019f81abeb7bb245dd490",
+   "block": "26172848",
+   "ts": "1791765503",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xea8f47b0f492ee145f40ccb20a936c1afd9cc7f5",
+   "amount": 100.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x6743981ff7d8f0dd8215f07ce0d0135c50186c09150bf222b81f073c186e89f3",
+   "block": "26172857",
+   "ts": "1791765611",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x069853b866e7099d41de09963af5d5e05f2ec613",
+   "amount": 280.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x4f39c964a81af2c3ed87f63717c7f910881576691b42773b318d14a32228cf53",
+   "block": "26172953",
+   "ts": "1791766763",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x06984fa31e2af49c9da346fb79ae5cf94298c613",
+   "amount": 280.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x138821e832b392c94037df4cab7ca5826c4035e29ac3ce738bcae11fe509a3e3",
+   "block": "26172986",
+   "ts": "1791767159",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x7d6f839979b4eb479aa7bfb21378481f0d1bd4cc",
+   "amount": 190.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xbbdaec380219f149ef86c48a90e0efd5bb9a248b0ebcf543b45d81fa258bbf18",
+   "block": "26173002",
+   "ts": "1791767351",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x9db33158b3e530a30ffc896d75e7c28662984dbc",
+   "amount": 0.07128519264920087,
+   "token": "\u0415\u206f\u03a4\u041d\u206f",
+   "real": false,
+   "kind": "fake-\u0415\u206f\u03a4\u041d\u206f"
+  },
+  {
+   "tx": "0x977896337a2cc5621cb043d8141f683cc48ef4daac98e04b6c769a9fe2c53c2c",
+   "block": "26173015",
+   "ts": "1791767507",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x5d31b47013c0ca63cc3eefd1bf3ff18415b56428",
+   "amount": 180.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xa298a2f44fbb57a6a439cfa6246ae6a4cae1816f131d9ad792955ce77a4688c3",
+   "block": "26173119",
+   "ts": "1791768767",
+   "from": "0x78c27837d6ee5ecc0532ff91045f1a82cd28f69e",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 500.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x17b9fa05a0c19b7edfaf7bd6cea536efb1c5cf30de7f61cccb36b976ab1dcd12",
+   "block": "26173123",
+   "ts": "1791768815",
+   "from": "0xf7a153b81d34dc07bba25fa52c6d046ae4e5936d",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 252.79,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xc8a94cdd83c4893aeb2d12b222ab37ab79da941290ba383c634a1aa67bbdae98",
+   "block": "26173131",
+   "ts": "1791768911",
+   "from": "0x3c99b629bea45202aab258e15670987b0c14d203",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 191.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xd590a8118150312f0ee24720663b853bb1d20c9bb312fa3616eafb4a806b526b",
+   "block": "26173137",
+   "ts": "1791768983",
+   "from": "0x9bf66d30cd2492389ab8fd51b9929cc6e88ab921",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 268.71,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xf80d5b329c58ce07161fb910d0c0fb19e0440dcb9557a8ee80e08e1d51255dac",
+   "block": "26173273",
+   "ts": "1791770615",
+   "from": "0x78c20c36bd1d2f57c1534fe27a68910c3e08f69e",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 500.0,
+   "token": "\u144c\u200dS\u200c\u216e\u200b\u0421",
+   "real": false,
+   "kind": "fake-\u144c\u200dS\u200c\u216e\u200b\u0421"
+  },
+  {
+   "tx": "0xf80d5b329c58ce07161fb910d0c0fb19e0440dcb9557a8ee80e08e1d51255dac",
+   "block": "26173273",
+   "ts": "1791770615",
+   "from": "0xf7a11f6eccdf096fd5486c8361979eee15d5936d",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 252.79,
+   "token": "\u144c\u200dS\u200c\u216e\u200b\u0421",
+   "real": false,
+   "kind": "fake-\u144c\u200dS\u200c\u216e\u200b\u0421"
+  },
+  {
+   "tx": "0xb8437d4ff361a60a0ef5d204b4278e7c07524a631fc30e60a5cdf35b6a970f44",
+   "block": "26173308",
+   "ts": "1791771035",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x8f755b5464e0186bc650482fcecae509166ad2d2",
+   "amount": 84.96,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x9f3a246017913eee5586249c6d2c3c61235b40de1d5335fb1d09e0057691b286",
+   "block": "26173327",
+   "ts": "1791771263",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x69a52a0570636ca391175ce619bbb9d348040bbc",
+   "amount": 400.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xcc0fca18825346ea589ceb8cbfff2e7f6b0d1e90c2b80b72a0a1026ffc594306",
+   "block": "26173341",
+   "ts": "1791771431",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x8f7582e4175419ec022ac4baffff38f20361d2d2",
+   "amount": 84.96,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x5d9540232b29a3085c2d946b16f7a30bd9cc4fee3053b6674cd835063bdd3fc3",
+   "block": "26173364",
+   "ts": "1791771707",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xcc20e1793bd729a45a8ea40e754d8e6eb81ec32b",
+   "amount": 97.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x7582389d04cb25a02a9de9c38e7717436eb27bd61684cbda562f00bdd4ec1dcd",
+   "block": "26173375",
+   "ts": "1791771839",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x069853b866e7099d41de09963af5d5e05f2ec613",
+   "amount": 55.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xaed62658b00284fd24fcafded7518259e81eb095dc1dea0bc7554408f29e6e7b",
+   "block": "26173384",
+   "ts": "1791771947",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x8f7582e4175419ec022ac4baffff38f20361d2d2",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x49230a8b018612f9760c02fa49e87463c8f6b92a15d293c32c65a8df23118aec",
+   "block": "26173393",
+   "ts": "1791772055",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xcc20eb26c62934694fe5fbb284f2d2d5db8bc32b",
+   "amount": 97.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xe5772bf6e1ef2267dd81c51490fe3ab5f5005bf33cef8fc0b52ef15c2afa81da",
+   "block": "26173394",
+   "ts": "1791772067",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xcc20eb26c62934694fe5fbb284f2d2d5db8bc32b",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x1039752fdced2bf4367ee326be9634f1688a65fd0d66c1843145da21bd5384bb",
+   "block": "26173552",
+   "ts": "1791773963",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xfab29da12e674988d6d9ae575f1c0b69e606c1e9",
+   "amount": 400.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xb9e6424632b4e6dd0c31daa9a8d375bfbee13c2f022b93af73aa78e409c121c6",
+   "block": "26173565",
+   "ts": "1791774119",
+   "from": "0x07537198e316cbb450b71e8aaf663a3c8e1e6b8e",
+   "to": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "amount": 1540.592098,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x3cf8f0cc33eb330a29bba8480ba83c7e3aea30a39cb4e1919d69b20853967dd7",
+   "block": "26177192",
+   "ts": "1791817739",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xcc208264ca59de00f54f16e35d51ecea99dfc32b",
+   "amount": 86.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x4cf3a7ef54acee1bbcb65187e0cdc7241136ac6e7e440c2659890da2d8e8fc29",
+   "block": "26177337",
+   "ts": "1791819491",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xdbeddb82f1c709cd4de220b949bd4f3e97bd0c11",
+   "amount": 75.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x880d2a8c64fb3b48269d90ad6715b19b5532449abdd41f26a864f76939025b86",
+   "block": "26177462",
+   "ts": "1791820991",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x1c4478a324697dc8733ba1710c94f26640fa5a3e",
+   "amount": 0.053203731458377,
+   "token": "\u0415\u206f\u03a4\u041d\u206f",
+   "real": false,
+   "kind": "fake-\u0415\u206f\u03a4\u041d\u206f"
+  },
+  {
+   "tx": "0x127165ee3dfe56937df1649cd06aa957af8baded80152cccfe6fe6a9feda8e6d",
+   "block": "26177683",
+   "ts": "1791823643",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x72c5cff330ebdad0d4787318f244855700767fab",
+   "amount": 87.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x14083c9bd283a18f64ac4ee59250f89e87d8b866d11ba849ca20ff0c27b7a609",
+   "block": "26178029",
+   "ts": "1791827807",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x01e8583419b626ec8a870e9aa8f28f9f8184eaeb",
+   "amount": 86.24,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x7f94443d005da15727174f5a7944fae8dff6be90ed14da5261aebeee7de899f4",
+   "block": "26178065",
+   "ts": "1791828239",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xbbdd46225b1d3e8418b65c1c8caf2dd56d201257",
+   "amount": 59.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x9e443aff25174c8c9be217ab0e96e66239bdd45485658f3a59e0fa3a57d98f24",
+   "block": "26178066",
+   "ts": "1791828251",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x2dae2e977dd75d42ada92e276b8b8f09ec8f2469",
+   "amount": 80.0,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0x843c67596307527ce4195c9022929e178e4e53c791b3d1ebc5d477b66a81770d",
+   "block": "26178195",
+   "ts": "1791829799",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x01e8b14a0794ddd69f88000b47f762f1c7ddeaeb",
+   "amount": 86.24,
+   "token": "U\u206fS\u206fD\ua4da",
+   "real": false,
+   "kind": "fake-U\u206fS\u206fD\ua4da"
+  },
+  {
+   "tx": "0xa72d78e6cafd51eaea819da07bfb2bf7a51f36f069a69a610d95594c3d0cc345",
+   "block": "26178323",
+   "ts": "1791831335",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x01e8c869862cfbed1fcc13844045d55a928deaeb",
+   "amount": 331.49,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0xbeb6cd353fbdcf25f962ba23580a8f8eae58a7e5d140137c927d794561fdbd11",
+   "block": "26178337",
+   "ts": "1791831503",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0x3bb838e724c62ec9b3e45125358d8038d34a7d70",
+   "amount": 69.77,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  },
+  {
+   "tx": "0x77e9150951e881be9c6adeb73193e554694005733cdfa9043e638df4168cf12b",
+   "block": "26178453",
+   "ts": "1791832895",
+   "from": "0x687537376e0e26cd0e4701e69424f5684ff480ae",
+   "to": "0xdbed21f22a31760b06ceaec780b013e9d6d60c11",
+   "amount": 0.0,
+   "token": "USDC",
+   "real": true,
+   "kind": "real-USDC"
+  }
+ ],
+ "lookalike_payout_triples": [
+  [
+   "0x8232fd54568a3fa3b970fe1d106c658a7da20268",
+   "0x823262e6cff0a7dae4a02a45825ef74c97cc0268",
+   "0x8232fbed45dce87a703474ad96d068c3cdac0268"
+  ],
+  [
+   "0x5a6988deb043e1fb95a4b0a269282e8be16f97bc",
+   "0x5a69f0c38dfbe94d2014c0436fd0462b1cce97bc",
+   "0x5a69f47a2bb6764654a8bc93312e74a63e4e97bc"
+  ],
+  [
+   "0xfab213c935757224d1d660fcbf7e29def45fc1e9",
+   "0xfab2f6a48acf2d6a730906be45b22d24fea9c1e9",
+   "0xfab29da12e674988d6d9ae575f1c0b69e606c1e9"
+  ],
+  [
+   "0xea8fee499d8965de344e9acf7e1a6b2d14ddc7f5",
+   "0xea8fdbee10ecd24c1249fdf59a7af952b270c7f5",
+   "0xea8f47b0f492ee145f40ccb20a936c1afd9cc7f5"
+  ],
+  [
+   "0x7d6f839979b4eb479aa7bfb21378481f0d1bd4cc",
+   "0x7d6f8f6310311ce04127fb4a557002ad46b8d4cc",
+   "0x7d6fb28b1c4b97df40d7d33045fb2e8fa9b0d4cc"
+  ],
+  [
+   "0xc9bdff68f9ebd9adbed078c5a5672645032b2785",
+   "0xc9bd22592086341eb158adcfd9f642d58b382785",
+   null
+  ]
+ ],
+ "window": {
+  "first_tx": "2026-10-10T20:56:00Z",
+  "last_seen": "2026-10-13T04:00:00Z"
+ },
+ "totals": {
+  "real_usdc_in": 8277.95,
+  "real_usdc_out": 7298.21,
+  "real_pyusd_in": 109.44,
+  "fake_usd_out_count": 29,
+  "zero_value_usdc_out": 16,
+  "payout_addresses": 20,
+  "hop1_forward_destinations": 34
+ }
+}
